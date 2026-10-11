@@ -1,5 +1,4 @@
-# IMPORTANT INFORMATION!!!
-I'm aware the architecture of this project is not already the right one.
+> **Note:** The codebase is a functional prototype and has not been refactored to its final modular form yet.
 
 # RDB
 
