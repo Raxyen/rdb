@@ -1,3 +1,6 @@
+# IMPORTANT INFORMATION!!!
+I'm aware the architecture of this project is not already the right one.
+
 # RDB
 
 ## Raxyen Debugger
